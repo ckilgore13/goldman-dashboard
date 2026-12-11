@@ -369,9 +369,54 @@ const GS_LIMIT  = 1_000_000_000;
 // GS_ORION_DATA_START
 const GS_AUM=17052643.99;
 const GS_REGISTRATIONS=81;
-const GS_SLEEVED_REGS=55;
+const GS_SLEEVED_REGS=56;
 const MODELS=[
   {name:'Carson House View Tactical Growth',count:2,aum:5082017.8},
+  {name:'Model Assignment Pending',count:22,aum:3761555.84},
+  {name:'BILS - SPDR Bloomberg 3-12 Mth Tbill',count:1,aum:920755.89},
+  {name:'Dynamic Core Aggressive',count:4,aum:827314.61},
+  {name:'Dividend Leaders',count:4,aum:797714.07},
+  {name:'Dynamic Core Growth',count:1,aum:611292.02},
+  {name:'Factor Core Aggressive',count:1,aum:584007.6},
+  {name:'QBI Low Volatility Global Large Cap',count:2,aum:577419.91},
+  {name:'Legacy Holdings',count:4,aum:572451.94},
+  {name:'BIL - SPDR Bloomberg 1-3 Mth Tbill',count:1,aum:569684.88},
+  {name:'Factor Core Moderate',count:1,aum:461076.39},
+  {name:'Factor Core Growth',count:2,aum:355003.81},
+  {name:'QBI Low Volatility US Small Cap',count:2,aum:350765.01},
+  {name:'Market Leaders',count:3,aum:274844.34},
+  {name:'Aggressive ETF Model Allocation',count:2,aum:263618.48},
+  {name:'Carson House View Strategic Aggressive',count:4,aum:251818.27},
+  {name:'SFM Tech AI Defense',count:1,aum:94234.69},
+  {name:'Mission Small Cap Growth',count:1,aum:88729.99},
+  {name:'Mission US Growth',count:1,aum:80041.39},
+  {name:'Carson House View Strategic Growth',count:2,aum:76551.33},
+  {name:'CHV Equity AI Leaders',count:1,aum:72743.56},
+  {name:'CHV Equity Women CEO Strategy',count:1,aum:65293.19},
+  {name:'Carson House View Tax Aware Growth',count:1,aum:48143.97},
+  {name:'Growth Leaders',count:1,aum:47248.79},
+  {name:'Mission Real Assets',count:1,aum:36149.89},
+  {name:'Mission International',count:1,aum:28345.31},
+  {name:'Factor Enhanced ESG',count:1,aum:28136.09},
+  {name:'Dynamic Core Moderate',count:1,aum:27292.44},
+  {name:'Diversified Blend Aggressive',count:3,aum:24559.78},
+  {name:'Mission Mid Cap Growth',count:1,aum:21820.49},
+  {name:'Mission Small Cap Value',count:1,aum:16899.8},
+  {name:'Carson House View Tactical Moderate',count:1,aum:15172.32},
+  {name:'Convex Global Tactical Income',count:1,aum:10213.78},
+  {name:'IWF - iShares Russell 1000 Growth',count:3,aum:9726.32},
+  {name:'Structured Notes',count:2,aum:0}
+];
+const GS_AUM_BY_OFFICE_LABELS=['BMY Wealth','CWMG Omaha','Strategic Financial','CWMG Marquette','Pesta & Pesta','Diamond Wealth Advisors','CWMG Hagerstown','Chessman Wealth Strategies','Bain Wealth Management'];
+const GS_AUM_BY_OFFICE_DATA=[8690065.75,3332962.86,2690029.41,1042616.52,728895.85,327299.98,106131.86,97212.15,37429.61];
+const GS_LS_AUM=0;
+const GS_LS_ACCTS=0;
+const GS_ORION_UPDATED='2026-12-11';
+// GS_ORION_DATA_END
+// GS_PREV_DATA_START
+const GS_PREV_AUM=15545004.31;
+const GS_PREV_DATE='2026-12-10';
+const PREV_MODELS=[{name:'Carson House View Tactical Growth',count:2,aum:5082017.8},
   {name:'Model Assignment Pending',count:23,aum:3788848.28},
   {name:'BILS - SPDR Bloomberg 3-12 Mth Tbill',count:1,aum:920755.89},
   {name:'Dynamic Core Aggressive',count:4,aum:827314.61},
@@ -404,50 +449,6 @@ const MODELS=[
   {name:'Carson House View Tactical Moderate',count:1,aum:15172.32},
   {name:'Convex Global Tactical Income',count:1,aum:10213.78},
   {name:'IWF - iShares Russell 1000 Growth',count:3,aum:9726.32},
-  {name:'Structured Notes',count:2,aum:0}
-];
-const GS_AUM_BY_OFFICE_LABELS=['BMY Wealth','CWMG Omaha','Strategic Financial','CWMG Marquette','Pesta & Pesta','Diamond Wealth Advisors','CWMG Hagerstown','Chessman Wealth Strategies','Bain Wealth Management'];
-const GS_AUM_BY_OFFICE_DATA=[8690065.75,3332962.86,2690029.41,1042616.52,728895.85,327299.98,106131.86,97212.15,37429.61];
-const GS_LS_AUM=0;
-const GS_LS_ACCTS=0;
-const GS_ORION_UPDATED='2026-12-11';
-// GS_ORION_DATA_END
-// GS_PREV_DATA_START
-const GS_PREV_AUM=15545004.31;
-const GS_PREV_DATE='2026-12-10';
-const PREV_MODELS=[{name:'Carson House View Tactical Growth',count:2,aum:5217438.8},
-  {name:'Model Assignment Pending',count:25,aum:1969858.28},
-  {name:'BILS - SPDR Bloomberg 3-12 Mth Tbill',count:1,aum:920571.51},
-  {name:'Dynamic Core Aggressive',count:4,aum:853225.66},
-  {name:'Dividend Leaders',count:4,aum:813673.18},
-  {name:'Dynamic Core Growth',count:1,aum:627380.09},
-  {name:'Factor Core Aggressive',count:1,aum:602554.68},
-  {name:'Legacy Holdings',count:4,aum:601372.65},
-  {name:'QBI Low Volatility Global Large Cap',count:2,aum:589275.26},
-  {name:'BIL - SPDR Bloomberg 1-3 Mth Tbill',count:1,aum:569623.08},
-  {name:'Factor Core Moderate',count:1,aum:470517.47},
-  {name:'Factor Core Growth',count:2,aum:364506.78},
-  {name:'QBI Low Volatility US Small Cap',count:2,aum:359028.94},
-  {name:'Market Leaders',count:3,aum:282568.05},
-  {name:'Aggressive ETF Model Allocation',count:1,aum:265156.95},
-  {name:'Carson House View Strategic Aggressive',count:4,aum:259435.9},
-  {name:'SFM Tech AI Defense',count:1,aum:97986.64},
-  {name:'Mission Small Cap Growth',count:1,aum:91722.44},
-  {name:'Mission US Growth',count:1,aum:82703.83},
-  {name:'Carson House View Strategic Growth',count:2,aum:78586.3},
-  {name:'CHV Equity AI Leaders',count:1,aum:75867.66},
-  {name:'CHV Equity Women CEO Strategy',count:1,aum:67470.36},
-  {name:'Carson House View Tax Aware Growth',count:1,aum:49588.15},
-  {name:'Growth Leaders',count:1,aum:48759.93},
-  {name:'Mission Real Assets',count:1,aum:37050.72},
-  {name:'Mission International',count:1,aum:29253.97},
-  {name:'Factor Enhanced ESG',count:1,aum:28934.31},
-  {name:'Mission Mid Cap Growth',count:1,aum:22605.75},
-  {name:'Mission Small Cap Value',count:1,aum:17398.28},
-  {name:'Carson House View Tactical Moderate',count:1,aum:15465.71},
-  {name:'Diversified Blend Aggressive',count:2,aum:15017.72},
-  {name:'Convex Global Tactical Income',count:1,aum:10352.25},
-  {name:'IWF - iShares Russell 1000 Growth',count:3,aum:10053.01},
   {name:'Structured Notes',count:2,aum:0}
 ];
 const GS_PREV_CAUSE='Market price movement -- daily equity price fluctuations across Goldman Sachs holdings.';
@@ -483,8 +484,8 @@ const GS_REG_DETAILS=[
   {id:'1940032',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:91555.35,regType:'Individual Retirement Account'},
   {id:'1948942',name:'Russell Nieland Rev Trust',office:'CWMG Omaha',aum:88729.99,regType:'Trust'},
   {id:'1912599',name:'Justin Haschke',office:'BMY Wealth',aum:80041.39,regType:'IRA Rollover'},
-  {id:'1948933',name:'Sloane  Nieland Irrevocable Trust',office:'CWMG Omaha',aum:79705.23,regType:'Trust'},
   {id:'1948937',name:'Van  Nieland Irrevocable Trust',office:'CWMG Omaha',aum:79705.23,regType:'Trust'},
+  {id:'1948933',name:'Sloane  Nieland Irrevocable Trust',office:'CWMG Omaha',aum:79705.23,regType:'Trust'},
   {id:'1948929',name:'Hayes  Nieland Irrevocable Trust',office:'CWMG Omaha',aum:79705.23,regType:'Trust'},
   {id:'1940026',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:72743.56,regType:'Individual Retirement Account'},
   {id:'1940027',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:72128.14,regType:'Individual Retirement Account'},
@@ -500,7 +501,7 @@ const GS_REG_DETAILS=[
   {id:'1940028',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:36149.89,regType:'Individual Retirement Account'},
   {id:'1940029',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:28345.31,regType:'Individual Retirement Account'},
   {id:'1943111',name:'Abby Stone',office:'CWMG Hagerstown',aum:28136.09,regType:'Individual Retirement Account'},
-  {id:'1928671',name:'Jana Klein',office:'BMY Wealth',aum:27292.44,regType:'IRA Rollover'},
+  {id:'1953279',name:'Jana Klein',office:'BMY Wealth',aum:27292.44,regType:'IRA Rollover'},
   {id:'1918936',name:'Ross Billings',office:'BMY Wealth',aum:26067.05,regType:'Roth'},
   {id:'1912643',name:'Mikah Taylor',office:'BMY Wealth',aum:24212.69,regType:'Roth'},
   {id:'1940030',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:21820.49,regType:'Individual Retirement Account'},
@@ -515,26 +516,26 @@ const GS_REG_DETAILS=[
   {id:'1914915',name:'Justin and Mikah Haschke and Taylor',office:'BMY Wealth',aum:4365.94,regType:'JTWROS'},
   {id:'1914931',name:'Justin and Mikah Haschke and Taylor',office:'BMY Wealth',aum:2680.19,regType:'JTWROS'},
   {id:'1914937',name:'Justin and Mikah Haschke and Taylor',office:'BMY Wealth',aum:2680.19,regType:'JTWROS'},
-  {id:'1949557',name:'SEAN ANTHONY PHILLIPS AND Leta Cherie Phillips Joint Revocable Living',office:'Chessman Wealth Strategies',aum:0.0,regType:'Trust'},
-  {id:'1949556',name:'The Robinson Living Trust Robinson Trust',office:'Diamond Wealth Advisors',aum:0.0,regType:'Invalid Type'},
-  {id:'1935114',name:'Michele Maynard',office:'CWMG SW',aum:0.0,regType:'Roth'},
-  {id:'1948969',name:'Jennifer Baldwin',office:'CWMG Marquette',aum:0.0,regType:'Roth'},
   {id:'1949336',name:'Scott Kanai',office:'Kanai Wealth Management Group',aum:0.0,regType:'Transfer on Death'},
-  {id:'1928672',name:'Gary Klein',office:'BMY Wealth',aum:0.0,regType:'Roth'},
-  {id:'1925725',name:'Kandace Gordy',office:'CWMG Omaha',aum:0.0,regType:'Transfer on Death'},
+  {id:'1948969',name:'Jennifer Baldwin',office:'CWMG Marquette',aum:0.0,regType:'Roth'},
+  {id:'1939711',name:'Kristin Williams',office:'BMY Wealth',aum:0.0,regType:'IRA Rollover'},
+  {id:'1949556',name:'The Robinson Living Trust Robinson Trust',office:'Diamond Wealth Advisors',aum:0.0,regType:'Invalid Type'},
+  {id:'1941237',name:'Ramona Chandler Mobley Ramona Mobley In',office:'Strategic Financial',aum:0.0,regType:'Individual'},
+  {id:'1941239',name:'Ramona Chandler Mobley, Llc Ramona, Llc (2)',office:'Strategic Financial',aum:0.0,regType:'Partnership'},
+  {id:'1949557',name:'SEAN ANTHONY PHILLIPS AND Leta Cherie Phillips Joint Revocable Living',office:'Chessman Wealth Strategies',aum:0.0,regType:'Trust'},
   {id:'1929430',name:'Jeffrey Maynard',office:'CWMG SW',aum:0.0,regType:'IRA Rollover'},
+  {id:'1935114',name:'Michele Maynard',office:'CWMG SW',aum:0.0,regType:'Roth'},
   {id:'1934845',name:'Michele Maynard',office:'CWMG SW',aum:0.0,regType:'IRA Rollover'},
   {id:'1930375',name:'Brian Swanson',office:'Diamond Wealth Advisors',aum:0.0,regType:'IRA Rollover'},
-  {id:'1939212',name:'Jacob Maynard',office:'CWMG SW',aum:0.0,regType:'Roth'},
   {id:'1938212',name:'Anthony Ray',office:'Pesta & Pesta',aum:0.0,regType:'Invalid Type'},
-  {id:'1939711',name:'Kristin Williams',office:'BMY Wealth',aum:0.0,regType:'IRA Rollover'},
-  {id:'1941239',name:'Ramona Chandler Mobley, Llc Ramona, Llc (2)',office:'Strategic Financial',aum:0.0,regType:'Partnership'},
-  {id:'1941237',name:'Ramona Chandler Mobley Ramona Mobley In',office:'Strategic Financial',aum:0.0,regType:'Individual'},
-  {id:'1925713',name:'Kandace Lynette Gordy Indv Kandi',office:'CWMG Omaha',aum:0.0,regType:'Individual'},
-  {id:'1926863',name:'Amanda Srader',office:'BMY Wealth',aum:0.0,regType:'Transfer on Death'},
-  {id:'1938257',name:'John L. and Peggy Monahan',office:'CWMG Omaha',aum:0.0,regType:'JTWROS'},
   {id:'1938211',name:'Anthony Ray Stout',office:'Pesta & Pesta',aum:0.0,regType:'IRA Rollover'},
-  {id:'1943297',name:'Mark GS Individual',office:'Bain Wealth Management',aum:0.0,regType:'Transfer on Death'}
+  {id:'1938257',name:'John L. and Peggy Monahan',office:'CWMG Omaha',aum:0.0,regType:'JTWROS'},
+  {id:'1925713',name:'Kandace Lynette Gordy Indv Kandi',office:'CWMG Omaha',aum:0.0,regType:'Individual'},
+  {id:'1925725',name:'Kandace Gordy',office:'CWMG Omaha',aum:0.0,regType:'Transfer on Death'},
+  {id:'1943297',name:'Mark GS Individual',office:'Bain Wealth Management',aum:0.0,regType:'Transfer on Death'},
+  {id:'1939212',name:'Jacob Maynard',office:'CWMG SW',aum:0.0,regType:'Roth'},
+  {id:'1928672',name:'Gary Klein',office:'BMY Wealth',aum:0.0,regType:'Roth'},
+  {id:'1926863',name:'Amanda Srader',office:'BMY Wealth',aum:0.0,regType:'Transfer on Death'}
 ];
 // GS_REG_DATA_END
 // GS_PREV_REG_DATA_START
@@ -1007,8 +1008,8 @@ const GS_TOTAL_PARTNER_OFFICES=262;
 // GS_ACCESS_HH_DATA_END
 // GS_CUSTODIAN_AUM_DATA_START
 const GS_CUSTODIAN_LABELS=['Goldman Sachs','Fidelity','Schwab'];
-const GS_CUSTODIAN_AUM=[17052643.99,17071965308.67,35090892317.54];
-const GS_CUSTODIAN_ACCTS=[81,113634,228621];
+const GS_CUSTODIAN_AUM=[17052643.99,16857077936.51,34788727910.89];
+const GS_CUSTODIAN_ACCTS=[81,113639,228614];
 const GS_CUSTODIAN_AUM_UPDATED='2026-12-11';
 // GS_CUSTODIAN_AUM_DATA_END
 // GS_PREV_CUSTODIAN_DATA_START
