@@ -969,10 +969,20 @@ new Chart(document.getElementById('originChart'),{
     plugins:{
       legend:{display:true,labels:{color:cv('--ts'),boxWidth:14}},
       tooltip:{callbacks:{label:ctx=>` ${ctx.parsed.y} account${ctx.parsed.y!==1?'s':''}`}},
-      datalabels:{display:true,anchor:'center',align:'center',
-        color:cv('--cb'),
-        font:ctx=>({weight:'700',size:ctx.dataset.data[ctx.dataIndex]>1?12:9}),
-        formatter:(v)=>v>0?v:''}
+      datalabels:{
+        display:ctx=>{
+          const v=ctx.dataset.data[ctx.dataIndex];
+          if(v===0)return false;
+          // wizard(0) value=1 only shows if no custodian bar is on top
+          if(v===1&&ctx.datasetIndex===0)return GS_ORIGIN_CUSTODIAN[ctx.dataIndex]===0;
+          return true;
+        },
+        anchor:ctx=>ctx.dataset.data[ctx.dataIndex]>1?'center':'end',
+        align:ctx=>ctx.dataset.data[ctx.dataIndex]>1?'center':'top',
+        offset:2,
+        color:ctx=>ctx.dataset.data[ctx.dataIndex]>1?cv('--cb'):(ctx.datasetIndex===0?cv('--s1'):cv('--s4')),
+        font:{weight:'700',size:12},
+        formatter:v=>v>0?v:''}
     },
     scales:{
       ...scV(),
