@@ -970,18 +970,30 @@ new Chart(document.getElementById('originChart'),{
       legend:{display:true,labels:{color:cv('--ts'),boxWidth:14}},
       tooltip:{callbacks:{label:ctx=>` ${ctx.parsed.y} account${ctx.parsed.y!==1?'s':''}`}},
       datalabels:{
-        display:ctx=>{
-          const v=ctx.dataset.data[ctx.dataIndex];
-          if(v===0)return false;
-          // wizard(0) value=1 only shows if no custodian bar is on top
-          if(v===1&&ctx.datasetIndex===0)return GS_ORIGIN_CUSTODIAN[ctx.dataIndex]===0;
-          return true;
-        },
+        display:ctx=>ctx.dataset.data[ctx.dataIndex]>0,
         anchor:ctx=>ctx.dataset.data[ctx.dataIndex]>1?'center':'end',
-        align:ctx=>ctx.dataset.data[ctx.dataIndex]>1?'center':'top',
-        offset:2,
-        color:ctx=>ctx.dataset.data[ctx.dataIndex]>1?cv('--cb'):(ctx.datasetIndex===0?cv('--s1'):cv('--s4')),
-        font:{weight:'700',size:12},
+        align:ctx=>{
+          const v=ctx.dataset.data[ctx.dataIndex];
+          if(v>1)return'center';
+          // wizard=1 with custodian on top: sit at the junction between segments
+          if(ctx.datasetIndex===0&&GS_ORIGIN_CUSTODIAN[ctx.dataIndex]>0)return'center';
+          return'top';
+        },
+        offset:ctx=>ctx.dataset.data[ctx.dataIndex]>1||ctx.datasetIndex===0&&GS_ORIGIN_CUSTODIAN[ctx.dataIndex]>0?0:2,
+        backgroundColor:ctx=>{
+          const v=ctx.dataset.data[ctx.dataIndex];
+          if(v===1&&ctx.datasetIndex===0&&GS_ORIGIN_CUSTODIAN[ctx.dataIndex]>0)return cv('--s1');
+          return null;
+        },
+        borderRadius:ctx=>ctx.dataset.data[ctx.dataIndex]===1&&ctx.datasetIndex===0&&GS_ORIGIN_CUSTODIAN[ctx.dataIndex]>0?2:0,
+        padding:ctx=>ctx.dataset.data[ctx.dataIndex]===1&&ctx.datasetIndex===0&&GS_ORIGIN_CUSTODIAN[ctx.dataIndex]>0?{top:1,bottom:1,left:2,right:2}:0,
+        color:ctx=>{
+          const v=ctx.dataset.data[ctx.dataIndex];
+          if(v>1)return cv('--cb');
+          if(ctx.datasetIndex===0&&GS_ORIGIN_CUSTODIAN[ctx.dataIndex]>0)return cv('--cb');
+          return ctx.datasetIndex===0?cv('--s1'):cv('--s4');
+        },
+        font:ctx=>({weight:'700',size:ctx.dataset.data[ctx.dataIndex]===1&&ctx.datasetIndex===0&&GS_ORIGIN_CUSTODIAN[ctx.dataIndex]>0?9:12}),
         formatter:v=>v>0?v:''}
     },
     scales:{
