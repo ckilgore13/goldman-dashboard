@@ -969,12 +969,9 @@ new Chart(document.getElementById('originChart'),{
     plugins:{
       legend:{display:true,labels:{color:cv('--ts'),boxWidth:14}},
       tooltip:{callbacks:{label:ctx=>` ${ctx.parsed.y} account${ctx.parsed.y!==1?'s':''}`}},
-      datalabels:{display:true,
-        anchor:ctx=>ctx.dataset.data[ctx.dataIndex]>2?'center':'end',
-        align:ctx=>ctx.dataset.data[ctx.dataIndex]>2?'center':'top',
-        offset:ctx=>ctx.dataset.data[ctx.dataIndex]>2?0:2,
-        color:ctx=>ctx.dataset.data[ctx.dataIndex]>2?cv('--cb'):cv('--ts'),
-        font:{weight:'700',size:12},formatter:(v)=>v>0?v:''}
+      datalabels:{display:true,anchor:'center',align:'center',
+        color:cv('--cb'),font:{weight:'700',size:12},
+        formatter:(v)=>v>1?v:''}
     },
     scales:{
       ...scV(),
