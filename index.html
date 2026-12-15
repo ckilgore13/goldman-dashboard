@@ -969,7 +969,12 @@ new Chart(document.getElementById('originChart'),{
     plugins:{
       legend:{display:true,labels:{color:cv('--ts'),boxWidth:14}},
       tooltip:{callbacks:{label:ctx=>` ${ctx.parsed.y} account${ctx.parsed.y!==1?'s':''}`}},
-      datalabels:{display:true,color:cv('--cb'),font:{weight:'700',size:12},formatter:(v)=>v>0?v:''}
+      datalabels:{display:true,
+        anchor:ctx=>ctx.dataset.data[ctx.dataIndex]>2?'center':'end',
+        align:ctx=>ctx.dataset.data[ctx.dataIndex]>2?'center':'top',
+        offset:ctx=>ctx.dataset.data[ctx.dataIndex]>2?0:2,
+        color:ctx=>ctx.dataset.data[ctx.dataIndex]>2?cv('--cb'):cv('--ts'),
+        font:{weight:'700',size:12},formatter:(v)=>v>0?v:''}
     },
     scales:{
       ...scV(),
@@ -986,7 +991,7 @@ new Chart(document.getElementById('originChart'),{
     type:'doughnut',
     data:{
       labels:GS_REGTYPES_LABELS,
-      datasets:[{data:GS_REGTYPES_DATA,backgroundColor:pal,borderWidth:2,borderColor:cv('--cb'),hoverBorderWidth:2}]
+      datasets:[{data:GS_REGTYPES_DATA,backgroundColor:GS_REGTYPES_LABELS.map((_,i)=>pal[i%pal.length]),borderWidth:2,borderColor:cv('--cb'),hoverBorderWidth:2}]
     },
     options:{responsive:true,maintainAspectRatio:true,cutout:'62%',
       plugins:{legend:{display:false},
@@ -1000,7 +1005,7 @@ new Chart(document.getElementById('originChart'),{
   const tbody=document.createElement('tbody');
   GS_REGTYPES_LABELS.forEach((lbl,i)=>{
     const tr=document.createElement('tr');
-    tr.innerHTML=`<td><span class="sw" style="background:${pal[i]}"></span>${lbl}</td><td class="r">${GS_REGTYPES_DATA[i]}</td>`;
+    tr.innerHTML=`<td><span class="sw" style="background:${pal[i%pal.length]}"></span>${lbl}</td><td class="r">${GS_REGTYPES_DATA[i]}</td>`;
     tbody.appendChild(tr);
   });
   tb.appendChild(tbody);
