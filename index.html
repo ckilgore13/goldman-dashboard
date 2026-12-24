@@ -103,7 +103,7 @@
     </div>
   </div>
   <div class="hr">
-    <span class="upd">Last updated: December 23, 2026 &bull; SF + Orion validated &bull; AUM match: ✓</span>
+    <span class="upd">Last updated: December 24, 2026 &bull; SF + Orion validated &bull; AUM match: ✓</span>
     <button class="tbtn" onclick="toggleTheme()">Toggle Dark Mode</button>
   </div>
 </header>
@@ -367,59 +367,59 @@ Chart.register(ChartDataLabels);
 // ── Gauge (SVG-based) ─────────────────────────────────────────────────────
 const GS_LIMIT  = 1_000_000_000;
 // GS_ORION_DATA_START
-const GS_AUM=19728144.35;
-const GS_REGISTRATIONS=93;
+const GS_AUM=20106995.71;
+const GS_REGISTRATIONS=96;
 const GS_SLEEVED_REGS=66;
 const MODELS=[
-  {name:'Carson House View Tactical Growth',count:2,aum:5168230.27},
-  {name:'Model Assignment Pending',count:24,aum:5035392.06},
-  {name:'Dynamic Core Aggressive',count:6,aum:1096817.22},
-  {name:'BILS - SPDR Bloomberg 3-12 Mth Tbill',count:1,aum:918638.04},
-  {name:'Dividend Leaders',count:4,aum:811612.43},
-  {name:'Dynamic Core Growth',count:1,aum:628161},
-  {name:'Legacy Holdings',count:4,aum:608232.19},
-  {name:'Factor Core Aggressive',count:1,aum:602101.08},
-  {name:'QBI Low Volatility Global Large Cap',count:2,aum:577334.59},
+  {name:'Model Assignment Pending',count:26,aum:5302879.73},
+  {name:'Carson House View Tactical Growth',count:2,aum:5208592.33},
+  {name:'Dynamic Core Aggressive',count:6,aum:1103819.79},
+  {name:'BILS - SPDR Bloomberg 3-12 Mth Tbill',count:1,aum:918822.42},
+  {name:'Dividend Leaders',count:4,aum:817653.29},
+  {name:'Dynamic Core Growth',count:1,aum:631989.83},
+  {name:'Legacy Holdings',count:5,aum:631173.18},
+  {name:'Factor Core Aggressive',count:1,aum:605734.67},
+  {name:'QBI Low Volatility Global Large Cap',count:2,aum:580487.27},
   {name:'BIL - SPDR Bloomberg 1-3 Mth Tbill',count:1,aum:568450.29},
-  {name:'Factor Core Moderate',count:1,aum:469476.05},
-  {name:'Carson House View Strategic Aggressive',count:5,aum:415747.66},
-  {name:'Dynamic Core Moderate',count:2,aum:370828.42},
-  {name:'Factor Core Growth',count:2,aum:363484.45},
-  {name:'QBI Low Volatility US Small Cap',count:2,aum:346411.38},
-  {name:'Market Leaders',count:3,aum:285118.42},
-  {name:'Aggressive ETF Model Allocation',count:2,aum:273434.31},
-  {name:'Innovator All-World Hedged Equity Model',count:1,aum:137395.68},
-  {name:'PIMCO Capital Preservation',count:1,aum:135374.27},
-  {name:'Mission Real Assets',count:2,aum:105110.23},
-  {name:'Mission US Growth',count:2,aum:102386.29},
-  {name:'SFM Tech AI Defense',count:1,aum:100177.04},
-  {name:'Mission Small Cap Growth',count:1,aum:90859.07},
-  {name:'Carson House View Strategic Growth',count:2,aum:85200.81},
-  {name:'CHV Equity AI Leaders',count:1,aum:79302.54},
-  {name:'QBI Low Volatility US Large Cap',count:1,aum:64984.03},
-  {name:'Growth Leaders',count:1,aum:50350.59},
-  {name:'Carson House View Tax Aware Growth',count:1,aum:49100.5},
-  {name:'SPYM - SPDR Port S&P 500',count:1,aum:30780.32},
-  {name:'Factor Enhanced ESG',count:1,aum:28665.93},
-  {name:'Mission International',count:1,aum:28486.07},
-  {name:'Diversified Blend Aggressive',count:3,aum:25093.82},
-  {name:'Mission Mid Cap Growth',count:1,aum:22700.06},
-  {name:'Mission Small Cap Value',count:1,aum:16731.05},
-  {name:'Carson House View Tactical Moderate',count:1,aum:15345.14},
-  {name:'IWF - iShares Russell 1000 Growth',count:3,aum:10345.2},
-  {name:'Convex Global Tactical Income',count:1,aum:10285.85},
+  {name:'Factor Core Moderate',count:1,aum:471997.75},
+  {name:'Carson House View Strategic Aggressive',count:5,aum:419536.13},
+  {name:'Dynamic Core Moderate',count:2,aum:373127.35},
+  {name:'Factor Core Growth',count:2,aum:365579.79},
+  {name:'QBI Low Volatility US Small Cap',count:2,aum:347066.88},
+  {name:'Market Leaders',count:3,aum:287728.37},
+  {name:'Aggressive ETF Model Allocation',count:2,aum:275880.72},
+  {name:'Innovator All-World Hedged Equity Model',count:1,aum:138041.18},
+  {name:'PIMCO Capital Preservation',count:1,aum:135410.69},
+  {name:'Mission Real Assets',count:2,aum:105516.27},
+  {name:'Mission US Growth',count:2,aum:103509.64},
+  {name:'SFM Tech AI Defense',count:1,aum:101421.95},
+  {name:'Mission Small Cap Growth',count:1,aum:91305.8},
+  {name:'Carson House View Strategic Growth',count:2,aum:85991.16},
+  {name:'CHV Equity AI Leaders',count:1,aum:79740.29},
+  {name:'QBI Low Volatility US Large Cap',count:1,aum:65398.67},
+  {name:'Growth Leaders',count:1,aum:50837.27},
+  {name:'Carson House View Tax Aware Growth',count:1,aum:49551.73},
+  {name:'SPYM - SPDR Port S&P 500',count:1,aum:31025.96},
+  {name:'Factor Enhanced ESG',count:1,aum:28828.95},
+  {name:'Mission International',count:1,aum:28641.1},
+  {name:'Diversified Blend Aggressive',count:3,aum:25336.52},
+  {name:'Mission Mid Cap Growth',count:1,aum:22887.71},
+  {name:'Mission Small Cap Value',count:1,aum:16810.49},
+  {name:'Carson House View Tactical Moderate',count:1,aum:15435.48},
+  {name:'IWF - iShares Russell 1000 Growth',count:3,aum:10460.77},
+  {name:'Convex Global Tactical Income',count:1,aum:10324.29},
   {name:'CHV Equity Women CEO Strategy',count:1,aum:0},
   {name:'Structured Notes',count:2,aum:0}
 ];
 const GS_AUM_BY_OFFICE_LABELS=['BMY Wealth','CWMG Omaha','Strategic Financial','CWMG Marquette','Diamond Wealth Advisors','Pesta & Pesta','CWMG Cedar Rapids','CWMG Hagerstown','Chessman Wealth Strategies','Kanai Wealth Management Group','Bain Wealth Management'];
-const GS_AUM_BY_OFFICE_DATA=[8871922.1,3442224.36,2757064.01,2431908.96,888947.61,777370.89,257511.94,106598.17,99064.45,50001.12,45530.74];
+const GS_AUM_BY_OFFICE_DATA=[8948230.83,3462541.82,2773592.87,2682683.86,892004.97,785239.62,259452.06,107297.58,99998.14,50001.12,45952.84];
 const GS_LS_AUM=0;
 const GS_LS_ACCTS=0;
-const GS_ORION_UPDATED='2026-12-23';
+const GS_ORION_UPDATED='2026-12-24';
 // GS_ORION_DATA_END
 // GS_PREV_DATA_START
-const GS_PREV_AUM=19818431.04;
-const GS_PREV_DATE='2026-12-22';
+const GS_PREV_AUM=19728144.35;
+const GS_PREV_DATE='2026-12-23';
 const PREV_MODELS=[{name:'Carson House View Tactical Growth',count:2,aum:5168230.27},
   {name:'Model Assignment Pending',count:24,aum:5035392.06},
   {name:'Dynamic Core Aggressive',count:6,aum:1096817.22},
@@ -464,7 +464,106 @@ const GS_PREV_CAUSE='Market price movement -- no significant cash flows detected
 // GS_PREV_DATA_END
 // GS_REG_DATA_START
 const GS_REG_DETAILS=[
-  {id:'1938056',name:'Curtis and Genna Jennings and Jennings',office:'BMY Wealth',aum:4863398.33,regType:'JTWROS'},
+  {id:'1938056',name:'Curtis and Genna Jennings and Jennings',office:'BMY Wealth',aum:4901400.84,regType:'JTWROS'},
+  {id:'1954461',name:'Jennifer P Baldwin',office:'CWMG Marquette',aum:1382286.07,regType:'Individual Retirement Account'},
+  {id:'1948968',name:'Jon Mommaerts',office:'CWMG Marquette',aum:1068692.70,regType:'Roth'},
+  {id:'1938057',name:'Curtis and Genna Jennings and Jennings',office:'BMY Wealth',aum:918822.42,regType:'JTWROS'},
+  {id:'1938210',name:'Anthony Ray Stout',office:'Pesta & Pesta',aum:785239.62,regType:'IRA Rollover'},
+  {id:'1912336',name:'Justin and MIKAH Haschke and TAYLOR',office:'BMY Wealth',aum:762617.29,regType:'JTWROS'},
+  {id:'1929506',name:'Bradley and Kimberley Owens and Owens',office:'BMY Wealth',aum:631989.83,regType:'JTWROS'},
+  {id:'1941239',name:'Ramona Chandler Mobley, Llc Ramona, Llc (2)',office:'Strategic Financial',aum:622351.94,regType:'Partnership'},
+  {id:'1941238',name:'Ramona Chandler Mobley, Llc Ramona, Llc',office:'Strategic Financial',aum:611853.78,regType:'Partnership'},
+  {id:'1948924',name:'Russell  Nieland',office:'CWMG Omaha',aum:605734.67,regType:'Individual Retirement Account'},
+  {id:'1940020',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:568450.29,regType:'Individual'},
+  {id:'1949556',name:'The Robinson Living Trust',office:'Diamond Wealth Advisors',aum:550749.41,regType:'Trust'},
+  {id:'1948918',name:'Marsha  Nieland',office:'CWMG Omaha',aum:471997.75,regType:'Individual Retirement Account'},
+  {id:'1948923',name:'Russell  Nieland',office:'CWMG Omaha',aum:360966.88,regType:'Individual Retirement Account'},
+  {id:'1905984',name:'Justin Haschke',office:'BMY Wealth',aum:350750.87,regType:'IRA Rollover'},
+  {id:'1953359',name:'Gary Klein',office:'BMY Wealth',aum:345261.78,regType:'IRA Rollover'},
+  {id:'1948917',name:'Marsha  Nieland',office:'CWMG Omaha',aum:343321.20,regType:'Individual Retirement Account'},
+  {id:'1940031',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:307191.49,regType:'Individual Retirement Account'},
+  {id:'1940786',name:'Russell  Nieland',office:'CWMG Omaha',aum:302385.04,regType:'Roth'},
+  {id:'1948925',name:'Russell  Nieland',office:'CWMG Omaha',aum:281206.92,regType:'Individual Retirement Account'},
+  {id:'1949953',name:'Brian Swanson',office:'Diamond Wealth Advisors',aum:268097.22,regType:'IRA Rollover'},
+  {id:'1948969',name:'Jennifer Baldwin',office:'CWMG Marquette',aum:231705.09,regType:'Roth'},
+  {id:'1948916',name:'Marsha  Nieland',office:'CWMG Omaha',aum:219520.39,regType:'Individual Retirement Account'},
+  {id:'1939287',name:'Matthew Wiess',office:'BMY Wealth',aum:212300.14,regType:'IRA Rollover'},
+  {id:'1948922',name:'Russell  Nieland',office:'CWMG Omaha',aum:211815.04,regType:'Individual Retirement Account'},
+  {id:'1907924',name:'Justin Haschke',office:'BMY Wealth',aum:182857.37,regType:'Roth'},
+  {id:'1955942',name:'Thaddeus J. Mcvay',office:'CWMG Cedar Rapids',aum:160019.05,regType:'Individual Retirement Account'},
+  {id:'1953360',name:'Gary Klein',office:'BMY Wealth',aum:138041.18,regType:'IRA Rollover'},
+  {id:'1953357',name:'Gary Klein',office:'BMY Wealth',aum:135410.69,regType:'IRA Rollover'},
+  {id:'1948915',name:'Marsha  Nieland',office:'CWMG Omaha',aum:135251.84,regType:'Individual Retirement Account'},
+  {id:'1948929',name:'Hayes  Nieland Irrevocable Trust',office:'CWMG Omaha',aum:102156.01,regType:'Trust'},
+  {id:'1948933',name:'Sloane  Nieland Irrevocable Trust',office:'CWMG Omaha',aum:102156.01,regType:'Trust'},
+  {id:'1948937',name:'Van  Nieland Irrevocable Trust',office:'CWMG Omaha',aum:102156.01,regType:'Trust'},
+  {id:'1940033',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:101421.95,regType:'Individual Retirement Account'},
+  {id:'1954675',name:'Leta Cherie Phillips',office:'Chessman Wealth Strategies',aum:99998.14,regType:'Beneficiary IRA'},
+  {id:'1943185',name:'Grady Brandon Mobley',office:'Strategic Financial',aum:99303.32,regType:'Individual'},
+  {id:'1940032',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:93821.85,regType:'Individual Retirement Account'},
+  {id:'1948942',name:'Russell Nieland Rev Trust',office:'CWMG Omaha',aum:91305.80,regType:'Trust'},
+  {id:'1912599',name:'Justin Haschke',office:'BMY Wealth',aum:85689.53,regType:'IRA Rollover'},
+  {id:'1959617',name:'Thaddeus J. Mcvay',office:'CWMG Cedar Rapids',aum:81612.90,regType:'Roth'},
+  {id:'1940026',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:79740.29,regType:'Individual Retirement Account'},
+  {id:'1940027',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:75428.23,regType:'Individual Retirement Account'},
+  {id:'1953358',name:'Gary Klein',office:'BMY Wealth',aum:69164.12,regType:'IRA Rollover'},
+  {id:'1953858',name:'Jake Stone',office:'CWMG Hagerstown',aum:65398.67,regType:'Roth'},
+  {id:'1938534',name:'Marsha  Nieland',office:'CWMG Omaha',aum:63194.75,regType:'Roth'},
+  {id:'1942971',name:'Russell Nieland Rev Trust',office:'CWMG Omaha',aum:52563.02,regType:'Trust'},
+  {id:'1943187',name:'Grady Brandon Mobley',office:'Strategic Financial',aum:50837.27,regType:'Individual'},
+  {id:'1949336',name:'Scott Kanai',office:'Kanai Wealth Management Group',aum:50001.12,regType:'Transfer on Death'},
+  {id:'1943186',name:'Grady Brandon Mobley',office:'Strategic Financial',aum:49551.73,regType:'Individual'},
+  {id:'1918941',name:'Ross Billings',office:'BMY Wealth',aum:47204.59,regType:'IRA Rollover'},
+  {id:'1947070',name:'Kurt GS Roth IRA',office:'Bain Wealth Management',aum:45952.84,regType:'Invalid Type'},
+  {id:'1928092',name:'Caroline Diebolt',office:'BMY Wealth',aum:45001.92,regType:'Transfer on Death'},
+  {id:'1942108',name:'Desire and Samuel Hernandez and Hernandez',office:'Diamond Wealth Advisors',aum:40038.32,regType:'JTWROS'},
+  {id:'1940028',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:36352.15,regType:'Individual Retirement Account'},
+  {id:'1955383',name:'Gary Klein',office:'BMY Wealth',aum:31025.96,regType:'Roth'},
+  {id:'1943111',name:'Abby Stone',office:'CWMG Hagerstown',aum:28828.95,regType:'Individual Retirement Account'},
+  {id:'1940029',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:28641.10,regType:'Individual Retirement Account'},
+  {id:'1953279',name:'Jana Klein',office:'BMY Wealth',aum:27865.57,regType:'IRA Rollover'},
+  {id:'1918936',name:'Ross Billings',office:'BMY Wealth',aum:27152.15,regType:'Roth'},
+  {id:'1912643',name:'Mikah Taylor',office:'BMY Wealth',aum:25213.81,regType:'Roth'},
+  {id:'1940030',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:22887.71,regType:'Individual Retirement Account'},
+  {id:'1955941',name:'Thaddeus J. Mcvay',office:'CWMG Cedar Rapids',aum:17820.11,regType:'Individual Retirement Account'},
+  {id:'1948941',name:'Russell Nieland Rev Trust',office:'CWMG Omaha',aum:16810.49,regType:'Trust'},
+  {id:'1943253',name:'Ronald Gass',office:'Strategic Financial',aum:15435.48,regType:'Individual Retirement Account'},
+  {id:'1940507',name:'Abby Stone',office:'CWMG Hagerstown',aum:13069.96,regType:'Roth'},
+  {id:'1943252',name:'Ronald Gass',office:'Strategic Financial',aum:10324.29,regType:'Individual Retirement Account'},
+  {id:'1952670',name:'Shane Michaelson',office:'Diamond Wealth Advisors',aum:10288.54,regType:'Transfer on Death'},
+  {id:'1952666',name:'Shane Michaelson',office:'Diamond Wealth Advisors',aum:7783.50,regType:'Roth'},
+  {id:'1942099',name:'Samuel Hernandez',office:'Diamond Wealth Advisors',aum:7524.03,regType:'Roth'},
+  {id:'1942103',name:'Desire Hernandez',office:'Diamond Wealth Advisors',aum:7523.95,regType:'Roth'},
+  {id:'1914915',name:'Justin and Mikah Haschke and Taylor',office:'BMY Wealth',aum:4696.85,regType:'JTWROS'},
+  {id:'1914931',name:'Justin and Mikah Haschke and Taylor',office:'BMY Wealth',aum:2881.96,regType:'JTWROS'},
+  {id:'1914937',name:'Justin and Mikah Haschke and Taylor',office:'BMY Wealth',aum:2881.96,regType:'JTWROS'},
+  {id:'1961491',name:'John Baxter',office:'BMY Wealth',aum:0.0,regType:'Transfer on Death'},
+  {id:'1956722',name:'Linda Kathleen Stewart Lawson',office:'BMY Wealth',aum:0.0,regType:'Beneficiary IRA'},
+  {id:'1957199',name:'Rajesh and Rupa Desai and Desai',office:'CWMG Franklin Lakes',aum:0.0,regType:'JTWROS'},
+  {id:'1961492',name:'John Baxter',office:'BMY Wealth',aum:0.0,regType:'Individual'},
+  {id:'1955290',name:'Linda Lawson',office:'BMY Wealth',aum:0.0,regType:'IRA Rollover'},
+  {id:'1955291',name:'Linda Lawson',office:'BMY Wealth',aum:0.0,regType:'Transfer on Death'},
+  {id:'1961486',name:'Grant Baxter',office:'BMY Wealth',aum:0.0,regType:'Transfer on Death'},
+  {id:'1925725',name:'Kandace Gordy',office:'CWMG Omaha',aum:0.0,regType:'Transfer on Death'},
+  {id:'1938257',name:'John L. and Peggy Monahan',office:'CWMG Omaha',aum:0.0,regType:'JTWROS'},
+  {id:'1935114',name:'Michele Maynard',office:'CWMG SW',aum:0.0,regType:'Roth'},
+  {id:'1934845',name:'Michele Maynard',office:'CWMG SW',aum:0.0,regType:'IRA Rollover'},
+  {id:'1938211',name:'Anthony Ray Stout',office:'Pesta & Pesta',aum:0.0,regType:'IRA Rollover'},
+  {id:'1939711',name:'Kristin Williams',office:'BMY Wealth',aum:0.0,regType:'IRA Rollover'},
+  {id:'1939212',name:'Jacob Maynard',office:'CWMG SW',aum:0.0,regType:'Roth'},
+  {id:'1938212',name:'Anthony Ray',office:'Pesta & Pesta',aum:0.0,regType:'Roth'},
+  {id:'1930375',name:'Brian Swanson',office:'Diamond Wealth Advisors',aum:0.0,regType:'IRA Rollover'},
+  {id:'1941237',name:'Ramona Chandler Mobley Ramona Mobley In',office:'Strategic Financial',aum:0.0,regType:'Individual'},
+  {id:'1926863',name:'Amanda Srader',office:'BMY Wealth',aum:0.0,regType:'Transfer on Death'},
+  {id:'1925713',name:'Kandace Lynette Gordy Indv Kandi',office:'CWMG Omaha',aum:0.0,regType:'Individual'},
+  {id:'1950637',name:'Jake Stone',office:'CWMG Hagerstown',aum:0.0,regType:'Roth'},
+  {id:'1943297',name:'Mark GS Individual',office:'Bain Wealth Management',aum:0.0,regType:'Transfer on Death'},
+  {id:'1929430',name:'Jeffrey Maynard',office:'CWMG SW',aum:0.0,regType:'IRA Rollover'},
+  {id:'1949557',name:'Sean Anthony Phillips AND Leta Cherie Phillips Joint Revocable Living',office:'Chessman Wealth Strategies',aum:0.0,regType:'Trust'}
+];
+// GS_REG_DATA_END
+// GS_PREV_REG_DATA_START
+const GS_PREV_REG_DETAILS=[{id:'1938056',name:'Curtis and Genna Jennings and Jennings',office:'BMY Wealth',aum:4863398.33,regType:'JTWROS'},
   {id:'1954461',name:'Jennifer P Baldwin',office:'CWMG Marquette',aum:1371511.24,regType:'Individual Retirement Account'},
   {id:'1948968',name:'Jon Mommaerts',office:'CWMG Marquette',aum:1060397.72,regType:'Roth'},
   {id:'1938057',name:'Curtis and Genna Jennings and Jennings',office:'BMY Wealth',aum:918638.04,regType:'JTWROS'},
@@ -536,102 +635,6 @@ const GS_REG_DETAILS=[
   {id:'1914915',name:'Justin and Mikah Haschke and Taylor',office:'BMY Wealth',aum:4644.78,regType:'JTWROS'},
   {id:'1914937',name:'Justin and Mikah Haschke and Taylor',office:'BMY Wealth',aum:2850.21,regType:'JTWROS'},
   {id:'1914931',name:'Justin and Mikah Haschke and Taylor',office:'BMY Wealth',aum:2850.21,regType:'JTWROS'},
-  {id:'1943297',name:'Mark GS Individual',office:'Bain Wealth Management',aum:0.0,regType:'Transfer on Death'},
-  {id:'1956722',name:'Linda Kathleen Stewart Lawson',office:'BMY Wealth',aum:0.0,regType:'Beneficiary IRA'},
-  {id:'1957199',name:'Rajesh and Rupa Desai and Desai',office:'CWMG Franklin Lakes',aum:0.0,regType:'JTWROS'},
-  {id:'1929430',name:'Jeffrey Maynard',office:'CWMG SW',aum:0.0,regType:'IRA Rollover'},
-  {id:'1955290',name:'Linda Lawson',office:'BMY Wealth',aum:0.0,regType:'IRA Rollover'},
-  {id:'1955291',name:'Linda Lawson',office:'BMY Wealth',aum:0.0,regType:'Transfer on Death'},
-  {id:'1941237',name:'Ramona Chandler Mobley Ramona Mobley In',office:'Strategic Financial',aum:0.0,regType:'Individual'},
-  {id:'1939711',name:'Kristin Williams',office:'BMY Wealth',aum:0.0,regType:'IRA Rollover'},
-  {id:'1938257',name:'John L. and Peggy Monahan',office:'CWMG Omaha',aum:0.0,regType:'JTWROS'},
-  {id:'1926863',name:'Amanda Srader',office:'BMY Wealth',aum:0.0,regType:'Transfer on Death'},
-  {id:'1948969',name:'Jennifer Baldwin',office:'CWMG Marquette',aum:0.0,regType:'Roth'},
-  {id:'1930375',name:'Brian Swanson',office:'Diamond Wealth Advisors',aum:0.0,regType:'IRA Rollover'},
-  {id:'1934845',name:'Michele Maynard',office:'CWMG SW',aum:0.0,regType:'IRA Rollover'},
-  {id:'1935114',name:'Michele Maynard',office:'CWMG SW',aum:0.0,regType:'Roth'},
-  {id:'1938211',name:'Anthony Ray Stout',office:'Pesta & Pesta',aum:0.0,regType:'IRA Rollover'},
-  {id:'1950637',name:'Jake Stone',office:'CWMG Hagerstown',aum:0.0,regType:'Roth'},
-  {id:'1938212',name:'Anthony Ray',office:'Pesta & Pesta',aum:0.0,regType:'Roth'},
-  {id:'1939212',name:'Jacob Maynard',office:'CWMG SW',aum:0.0,regType:'Roth'},
-  {id:'1925713',name:'Kandace Lynette Gordy Indv Kandi',office:'CWMG Omaha',aum:0.0,regType:'Individual'},
-  {id:'1949557',name:'Sean Anthony Phillips AND Leta Cherie Phillips Joint Revocable Living',office:'Chessman Wealth Strategies',aum:0.0,regType:'Trust'},
-  {id:'1925725',name:'Kandace Gordy',office:'CWMG Omaha',aum:0.0,regType:'Transfer on Death'}
-];
-// GS_REG_DATA_END
-// GS_PREV_REG_DATA_START
-const GS_PREV_REG_DETAILS=[{id:'1938056',name:'Curtis and Genna Jennings and Jennings',office:'BMY Wealth',aum:4880138.08,regType:'JTWROS'},
-  {id:'1954461',name:'Jennifer P Baldwin',office:'CWMG Marquette',aum:1376204.31,regType:'Individual Retirement Account'},
-  {id:'1948968',name:'Jon Mommaerts',office:'CWMG Marquette',aum:1064085.58,regType:'Roth'},
-  {id:'1938057',name:'Curtis and Genna Jennings and Jennings',office:'BMY Wealth',aum:921677.79,regType:'JTWROS'},
-  {id:'1938210',name:'Anthony Ray Stout',office:'Pesta & Pesta',aum:789825.89,regType:'IRA Rollover'},
-  {id:'1912336',name:'Justin and MIKAH Haschke and TAYLOR',office:'BMY Wealth',aum:761439.67,regType:'JTWROS'},
-  {id:'1929506',name:'Bradley and Kimberley Owens and Owens',office:'BMY Wealth',aum:630538.48,regType:'JTWROS'},
-  {id:'1941239',name:'Ramona Chandler Mobley, Llc Ramona, Llc (2)',office:'Strategic Financial',aum:619479.49,regType:'Partnership'},
-  {id:'1941238',name:'Ramona Chandler Mobley, Llc Ramona, Llc',office:'Strategic Financial',aum:609525.48,regType:'Partnership'},
-  {id:'1948924',name:'Russell  Nieland',office:'CWMG Omaha',aum:604339.48,regType:'Individual Retirement Account'},
-  {id:'1940020',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:570302.88,regType:'Individual'},
-  {id:'1949556',name:'The Robinson Living Trust Robinson Trust',office:'Diamond Wealth Advisors',aum:550737.04,regType:'Invalid Type'},
-  {id:'1948918',name:'Marsha  Nieland',office:'CWMG Omaha',aum:470728.73,regType:'Individual Retirement Account'},
-  {id:'1948923',name:'Russell  Nieland',office:'CWMG Omaha',aum:356482.37,regType:'Individual Retirement Account'},
-  {id:'1905984',name:'Justin Haschke',office:'BMY Wealth',aum:351640.86,regType:'IRA Rollover'},
-  {id:'1953359',name:'Gary Klein',office:'BMY Wealth',aum:344132.41,regType:'IRA Rollover'},
-  {id:'1948917',name:'Marsha  Nieland',office:'CWMG Omaha',aum:340375.45,regType:'Individual Retirement Account'},
-  {id:'1940031',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:305838.32,regType:'Individual Retirement Account'},
-  {id:'1940786',name:'Russell  Nieland',office:'CWMG Omaha',aum:301648.70,regType:'Roth'},
-  {id:'1948925',name:'Russell  Nieland',office:'CWMG Omaha',aum:278767.40,regType:'Individual Retirement Account'},
-  {id:'1949953',name:'Brian Swanson',office:'Diamond Wealth Advisors',aum:268960.60,regType:'IRA Rollover'},
-  {id:'1948916',name:'Marsha  Nieland',office:'CWMG Omaha',aum:216898.54,regType:'Individual Retirement Account'},
-  {id:'1948922',name:'Russell  Nieland',office:'CWMG Omaha',aum:211947.02,regType:'Individual Retirement Account'},
-  {id:'1939287',name:'Matthew Wiess',office:'BMY Wealth',aum:210918.59,regType:'IRA Rollover'},
-  {id:'1907924',name:'Justin Haschke',office:'BMY Wealth',aum:182657.71,regType:'Roth'},
-  {id:'1955942',name:'Thaddeus J. Mcvay',office:'CWMG Cedar Rapids',aum:159776.01,regType:'Individual Retirement Account'},
-  {id:'1953360',name:'Gary Klein',office:'BMY Wealth',aum:137657.76,regType:'IRA Rollover'},
-  {id:'1948915',name:'Marsha  Nieland',office:'CWMG Omaha',aum:135320.23,regType:'Individual Retirement Account'},
-  {id:'1953357',name:'Gary Klein',office:'BMY Wealth',aum:135310.92,regType:'IRA Rollover'},
-  {id:'1940033',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:101761.13,regType:'Individual Retirement Account'},
-  {id:'1948933',name:'Sloane  Nieland Irrevocable Trust',office:'CWMG Omaha',aum:101412.32,regType:'Trust'},
-  {id:'1948929',name:'Hayes  Nieland Irrevocable Trust',office:'CWMG Omaha',aum:101412.32,regType:'Trust'},
-  {id:'1948937',name:'Van  Nieland Irrevocable Trust',office:'CWMG Omaha',aum:101412.32,regType:'Trust'},
-  {id:'1954675',name:'Leta Cherie Phillips',office:'Chessman Wealth Strategies',aum:99223.14,regType:'Beneficiary IRA'},
-  {id:'1943185',name:'Grady Brandon Mobley',office:'Strategic Financial',aum:98443.51,regType:'Individual'},
-  {id:'1940032',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:92993.47,regType:'Individual Retirement Account'},
-  {id:'1948942',name:'Russell Nieland Rev Trust',office:'CWMG Omaha',aum:91728.80,regType:'Trust'},
-  {id:'1912599',name:'Justin Haschke',office:'BMY Wealth',aum:85736.09,regType:'IRA Rollover'},
-  {id:'1959617',name:'Thaddeus J. Mcvay',office:'CWMG Cedar Rapids',aum:81212.14,regType:'Roth'},
-  {id:'1940026',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:80961.02,regType:'Individual Retirement Account'},
-  {id:'1940027',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:74910.17,regType:'Individual Retirement Account'},
-  {id:'1953358',name:'Gary Klein',office:'BMY Wealth',aum:68848.21,regType:'IRA Rollover'},
-  {id:'1953858',name:'Jake Stone',office:'CWMG Hagerstown',aum:64548.80,regType:'Roth'},
-  {id:'1938534',name:'Marsha  Nieland',office:'CWMG Omaha',aum:63044.85,regType:'Roth'},
-  {id:'1942971',name:'Russell Nieland Rev Trust',office:'CWMG Omaha',aum:52074.47,regType:'Trust'},
-  {id:'1943187',name:'Grady Brandon Mobley',office:'Strategic Financial',aum:50848.69,regType:'Individual'},
-  {id:'1949336',name:'Scott Kanai',office:'Kanai Wealth Management Group',aum:50000.00,regType:'Transfer on Death'},
-  {id:'1943186',name:'Grady Brandon Mobley',office:'Strategic Financial',aum:49187.83,regType:'Individual'},
-  {id:'1918941',name:'Ross Billings',office:'BMY Wealth',aum:47133.15,regType:'IRA Rollover'},
-  {id:'1947070',name:'Kurt GS Roth IRA',office:'Bain Wealth Management',aum:45601.54,regType:'Invalid Type'},
-  {id:'1928092',name:'Caroline Diebolt',office:'BMY Wealth',aum:45000.96,regType:'Transfer on Death'},
-  {id:'1942108',name:'Desire and Samuel Hernandez and Hernandez',office:'Diamond Wealth Advisors',aum:39729.41,regType:'JTWROS'},
-  {id:'1940028',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:36182.12,regType:'Individual Retirement Account'},
-  {id:'1955383',name:'Gary Klein',office:'BMY Wealth',aum:30897.12,regType:'Roth'},
-  {id:'1943111',name:'Abby Stone',office:'CWMG Hagerstown',aum:28768.47,regType:'Individual Retirement Account'},
-  {id:'1940029',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:28331.10,regType:'Individual Retirement Account'},
-  {id:'1953279',name:'Jana Klein',office:'BMY Wealth',aum:27772.26,regType:'IRA Rollover'},
-  {id:'1918936',name:'Ross Billings',office:'BMY Wealth',aum:27116.99,regType:'Roth'},
-  {id:'1912643',name:'Mikah Taylor',office:'BMY Wealth',aum:25180.77,regType:'Roth'},
-  {id:'1940030',name:'Scott M Fitzgerald',office:'Strategic Financial',aum:22950.53,regType:'Individual Retirement Account'},
-  {id:'1955941',name:'Thaddeus J. Mcvay',office:'CWMG Cedar Rapids',aum:17829.27,regType:'Individual Retirement Account'},
-  {id:'1948941',name:'Russell Nieland Rev Trust',office:'CWMG Omaha',aum:16746.44,regType:'Trust'},
-  {id:'1943253',name:'Ronald Gass',office:'Strategic Financial',aum:15395.18,regType:'Individual Retirement Account'},
-  {id:'1940507',name:'Abby Stone',office:'CWMG Hagerstown',aum:12973.09,regType:'Roth'},
-  {id:'1943252',name:'Ronald Gass',office:'Strategic Financial',aum:10266.82,regType:'Individual Retirement Account'},
-  {id:'1952670',name:'Shane Michaelson',office:'Diamond Wealth Advisors',aum:10215.47,regType:'Transfer on Death'},
-  {id:'1952666',name:'Shane Michaelson',office:'Diamond Wealth Advisors',aum:7806.75,regType:'Roth'},
-  {id:'1942103',name:'Desire Hernandez',office:'Diamond Wealth Advisors',aum:7470.71,regType:'Roth'},
-  {id:'1942099',name:'Samuel Hernandez',office:'Diamond Wealth Advisors',aum:7470.71,regType:'Roth'},
-  {id:'1914915',name:'Justin and Mikah Haschke and Taylor',office:'BMY Wealth',aum:4704.21,regType:'JTWROS'},
-  {id:'1914937',name:'Justin and Mikah Haschke and Taylor',office:'BMY Wealth',aum:2886.45,regType:'JTWROS'},
-  {id:'1914931',name:'Justin and Mikah Haschke and Taylor',office:'BMY Wealth',aum:2886.45,regType:'JTWROS'},
   {id:'1943297',name:'Mark GS Individual',office:'Bain Wealth Management',aum:0.0,regType:'Transfer on Death'},
   {id:'1956722',name:'Linda Kathleen Stewart Lawson',office:'BMY Wealth',aum:0.0,regType:'Beneficiary IRA'},
   {id:'1957199',name:'Rajesh and Rupa Desai and Desai',office:'CWMG Franklin Lakes',aum:0.0,regType:'JTWROS'},
@@ -824,24 +827,24 @@ buildTable();
 
 // GS_ORIGIN_DATA_START
 const GS_ORIGIN_LABELS=['BMY Wealth','CWMG Omaha','Strategic Financial','Diamond Wealth Advisors','CWMG Hagerstown','CWMG SW','CWMG Marquette','CWMG Cedar Rapids','Pesta & Pesta','Chessman Wealth Strategies','Bain Wealth Management','CWMG Franklin Lakes','Kanai Wealth Management Group'];
-const GS_ORIGIN_WIZARD=[25,18,14,6,3,4,2,3,1,2,2,1,1];
+const GS_ORIGIN_WIZARD=[28,18,14,6,3,4,2,3,1,2,2,1,1];
 const GS_ORIGIN_CUSTODIAN=[1,1,3,2,1,0,1,0,2,0,0,0,0];
 // GS_ORIGIN_DATA_END
 
 // GS_NEWACCTS_DATA_START
 const GS_NEWACCTS_LABELS=['BMY Wealth','CWMG Omaha','Strategic Financial','Diamond Wealth Advisors','CWMG Hagerstown','CWMG SW','CWMG Marquette','CWMG Cedar Rapids','Pesta & Pesta','Chessman Wealth Strategies','Bain Wealth Management','CWMG Franklin Lakes','Kanai Wealth Management Group'];
-const GS_NEWACCTS_DATA_30=[25,18,14,6,3,4,2,3,1,2,2,1,1];
-const GS_WIZARD_30=82;
-const GS_REGS_30=93;
-const GS_WIZARD_60=82;
-const GS_REGS_60=93;
-const GS_WIZARD_90=82;
-const GS_REGS_90=93;
+const GS_NEWACCTS_DATA_30=[28,18,14,6,3,4,2,3,1,2,2,1,1];
+const GS_WIZARD_30=85;
+const GS_REGS_30=96;
+const GS_WIZARD_60=85;
+const GS_REGS_60=96;
+const GS_WIZARD_90=85;
+const GS_REGS_90=96;
 // GS_NEWACCTS_DATA_END
 // GS_REGTYPES_DATA_START
-const GS_REGTYPES_LABELS=['Individual Retirement Account','Roth','IRA Rollover','JTWROS','Transfer on Death','Trust','Individual','Beneficiary IRA','Invalid Type','Partnership'];
-const GS_REGTYPES_DATA=[22,18,17,10,7,7,6,2,2,2];
-const GS_CUSTODIAN_REG_LABELS=['IRA Rollover','Partnership','Individual','Individual Retirement Account','Beneficiary IRA','Roth','Invalid Type'];
+const GS_REGTYPES_LABELS=['Individual Retirement Account','Roth','IRA Rollover','JTWROS','Transfer on Death','Trust','Individual','Beneficiary IRA','Partnership','Invalid Type'];
+const GS_REGTYPES_DATA=[22,18,17,10,9,8,7,2,2,1];
+const GS_CUSTODIAN_REG_LABELS=['IRA Rollover','Individual','Partnership','Beneficiary IRA','Trust','Roth','Individual Retirement Account'];
 const GS_CUSTODIAN_REG_DATA=[3,2,2,1,1,1,1];
 // GS_REGTYPES_DATA_END
 
@@ -1059,21 +1062,21 @@ new Chart(document.getElementById('originChart'),{
 const GS_ACCESS_LABELS=['CWMG-Great Lakes','CWMG-SW','CWMG-Omaha','Silverhawk Private Wealth','CWMG-Cedar Rapids','CWMG-The Shobe Financial Group','CWMG-Englewood','BMY','Applied Financial Planning','WealthCare Partners','Sweet Financial Partners','CWMG-Doylestown','Diamond Wealth Advisors','CWMG-Hagerstown','Pinnacle Wealth Management','Oakeson Steiner Wealth & Retirement','Gold Family Wealth','SRQ Wealth','CWMG-Franklin Lakes','CWMG-West Des Moines','Wells Trecaso','CWMG-Scottsdale-Pine','Bain Wealth Management','Boston Retirement Group','CWMG-Pittsburgh','CWMG-Marquette','Equity Planning Inc.','CWMG-Covington','Wise Counsel','TrueNorth 42 Wealth','Two Bird Wealth Strategies','Strategic Financial','The Thigpen Group','CWMG-Bedford','CWMG-Minneapolis','CWMG-Johnson City','CWMG-Orlando','Mitlin Financial','Wealth Management Inc.','CWMG-Portland','CWMG-SF','Premier Wealth Management','Pesta and Pesta','CWMG-Northwest Denver','CWMG-Pella','Dorhout Retirement Services','Financial Impact Advisors','Aspire Financial Planning','CWMG-DC','CWMG-Green Bay','Jacob William Advisory','Hoffmeyer Wealth Management','CWMG-Las Vegas','Barrington Wealth Management','Waterstone Private Wealth Management','Kanai Wealth Mangement Group','CWMG-Billings','Latitude Wealth Management','FCM Financial','CWMG-Walla Walla','BluePrint Wealth','Chessman Wealth Strategies','CWMG-Gilbert','CWMG-Advisor Extension'];
 const GS_ACCESS_DATA=[25,22,22,18,15,14,13,13,12,12,12,11,11,11,11,10,10,10,10,9,8,8,8,7,7,7,6,6,6,6,6,6,6,6,6,6,6,5,5,5,5,5,5,4,4,4,4,4,4,4,4,4,3,3,3,3,3,2,2,2,2,2,2,1];
 const GS_ACCESS_TOTAL=476;
-const GS_ACCESS_UPDATED='2026-12-23';
+const GS_ACCESS_UPDATED='2026-12-24';
 // GS_ACCESS_DATA_END
 // GS_ACCESS_HH_DATA_START
 const GS_TOTAL_PARTNER_OFFICES=263;
 // GS_ACCESS_HH_DATA_END
 // GS_CUSTODIAN_AUM_DATA_START
 const GS_CUSTODIAN_LABELS=['Goldman Sachs','Fidelity','Schwab'];
-const GS_CUSTODIAN_AUM=[19728144.35,17226149550.14,36766498204.18];
-const GS_CUSTODIAN_ACCTS=[93,113909,230873];
-const GS_CUSTODIAN_AUM_UPDATED='2026-12-23';
+const GS_CUSTODIAN_AUM=[20106995.71,17291966592.82,37038834402.66];
+const GS_CUSTODIAN_ACCTS=[96,113983,231603];
+const GS_CUSTODIAN_AUM_UPDATED='2026-12-24';
 // GS_CUSTODIAN_AUM_DATA_END
 // GS_PREV_CUSTODIAN_DATA_START
-const GS_PREV_CUSTODIAN_AUM=[19818431.04,17208458094.55,36533095130.04];
-const GS_PREV_CUSTODIAN_ACCTS=[93,113843,230417];
-const GS_PREV_CUSTODIAN_DATE='2026-12-22';
+const GS_PREV_CUSTODIAN_AUM=[19728144.35,17226149550.14,36766498204.18];
+const GS_PREV_CUSTODIAN_ACCTS=[93,113909,230873];
+const GS_PREV_CUSTODIAN_DATE='2026-12-23';
 // GS_PREV_CUSTODIAN_DATA_END
 new Chart(document.getElementById('accessChart'),{
   type:'bar',
