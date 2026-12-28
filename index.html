@@ -422,8 +422,8 @@ const GS_ORION_UPDATED='2026-12-28';
 // GS_PREV_DATA_START
 const GS_PREV_AUM=20389636.88;
 const GS_PREV_DATE='2026-12-25';
-const PREV_MODELS=[{name:'Model Assignment Pending',count:28,aum:5505550.94},
-  {name:'Carson House View Tactical Growth',count:2,aum:5235573.05},
+const PREV_MODELS=[{name:'Carson House View Tactical Growth',count:2,aum:5235573.05},
+  {name:'Model Assignment Pending',count:27,aum:4954801.53},
   {name:'Dynamic Core Aggressive',count:6,aum:1111573.72},
   {name:'BILS - SPDR Bloomberg 3-12 Mth Tbill',count:1,aum:919098.99},
   {name:'Dividend Leaders',count:4,aum:824374.76},
@@ -432,6 +432,7 @@ const PREV_MODELS=[{name:'Model Assignment Pending',count:28,aum:5505550.94},
   {name:'Factor Core Aggressive',count:1,aum:609916.92},
   {name:'QBI Low Volatility Global Large Cap',count:2,aum:585834.7},
   {name:'BIL - SPDR Bloomberg 1-3 Mth Tbill',count:1,aum:568697.49},
+  {name:'Mission Opportunity',count:1,aum:479151.99},
   {name:'Factor Core Moderate',count:1,aum:474140.17},
   {name:'Carson House View Strategic Aggressive',count:5,aum:422372.28},
   {name:'Dynamic Core Moderate',count:2,aum:374864.88},
@@ -447,6 +448,7 @@ const PREV_MODELS=[{name:'Model Assignment Pending',count:28,aum:5505550.94},
   {name:'Mission Small Cap Growth',count:1,aum:91719.86},
   {name:'Carson House View Strategic Growth',count:2,aum:86522.78},
   {name:'CHV Equity AI Leaders',count:1,aum:80309.38},
+  {name:'FLMI - Franklin Dynamic Municipal Bond',count:1,aum:71597.42},
   {name:'QBI Low Volatility US Large Cap',count:1,aum:66092.4},
   {name:'Growth Leaders',count:1,aum:51065.87},
   {name:'Carson House View Tax Aware Growth',count:1,aum:49876.15},
@@ -1069,9 +1071,9 @@ new Chart(document.getElementById('originChart'),{
 
 // ── Chart 5: Access by Office ─────────────────────────────────────────────
 // GS_ACCESS_DATA_START
-const GS_ACCESS_LABELS=['CWMG-Great Lakes','CWMG-SW','CWMG-Omaha','Silverhawk Private Wealth','CWMG-Cedar Rapids','CWMG-The Shobe Financial Group','CWMG-Englewood','BMY','Applied Financial Planning','WealthCare Partners','Sweet Financial Partners','CWMG-Doylestown','Diamond Wealth Advisors','CWMG-Hagerstown','Pinnacle Wealth Management','Oakeson Steiner Wealth & Retirement','Gold Family Wealth','SRQ Wealth','CWMG-Franklin Lakes','CWMG-West Des Moines','Wells Trecaso','CWMG-Scottsdale-Pine','Bain Wealth Management','Boston Retirement Group','CWMG-Pittsburgh','CWMG-Marquette','Equity Planning Inc.','CWMG-Covington','Wise Counsel','TrueNorth 42 Wealth','Two Bird Wealth Strategies','Strategic Financial','The Thigpen Group','CWMG-Bedford','CWMG-Minneapolis','CWMG-Johnson City','CWMG-Orlando','Mitlin Financial','Wealth Management Inc.','CWMG-Portland','CWMG-SF','Premier Wealth Management','Pesta and Pesta','CWMG-Northwest Denver','CWMG-Pella','Dorhout Retirement Services','Financial Impact Advisors','Aspire Financial Planning','CWMG-DC','CWMG-Green Bay','Jacob William Advisory','Hoffmeyer Wealth Management','CWMG-Las Vegas','Barrington Wealth Management','Waterstone Private Wealth Management','Kanai Wealth Mangement Group','CWMG-Billings','Latitude Wealth Management','FCM Financial','CWMG-Walla Walla','BluePrint Wealth','Chessman Wealth Strategies','CWMG-Gilbert','CWMG-Advisor Extension'];
-const GS_ACCESS_DATA=[25,22,22,18,15,14,13,13,12,12,12,11,11,11,11,10,10,10,10,9,8,8,8,7,7,7,6,6,6,6,6,6,6,6,6,6,6,5,5,5,5,5,5,4,4,4,4,4,4,4,4,4,3,3,3,3,3,2,2,2,2,2,2,1];
-const GS_ACCESS_TOTAL=476;
+const GS_ACCESS_LABELS=['CWMG-Great Lakes','CWMG-Omaha','CWMG-SW','Silverhawk Private Wealth','CWMG-Cedar Rapids','CWMG-The Shobe Financial Group','CWMG-Englewood','BMY','Sweet Financial Partners','WealthCare Partners','Applied Financial Planning','CWMG-Hagerstown','Diamond Wealth Advisors','CWMG-Doylestown','Pinnacle Wealth Management','Oakeson Steiner Wealth & Retirement','Gold Family Wealth','CWMG-Franklin Lakes','SRQ Wealth','CWMG-West Des Moines','Bain Wealth Management','CWMG-Scottsdale-Pine','Wells Trecaso','CWMG-Marquette','CWMG-Pittsburgh','Boston Retirement Group','Strategic Financial','Equity Planning Inc.','The Thigpen Group','Two Bird Wealth Strategies','TrueNorth 42 Wealth','Wise Counsel','CWMG-Covington','CWMG-Minneapolis','CWMG-Johnson City','CWMG-Bedford','Avery Wealth','CWMG-Orlando','CWMG-Portland','Pesta and Pesta','Wealth Management Inc.','Premier Wealth Management','CWMG-SF','Mitlin Financial','Dorhout Retirement Services','CWMG-DC','CWMG-Pella','Aspire Financial Planning','CWMG-Northwest Denver','Hoffmeyer Wealth Management','Jacob William Advisory','Financial Impact Advisors','CWMG-Green Bay','Barrington Wealth Management','Waterstone Private Wealth Management','CWMG-Las Vegas','Kanai Wealth Mangement Group','CWMG-Billings','BluePrint Wealth','FCM Financial','CWMG-Gilbert','Latitude Wealth Management','Chessman Wealth Strategies','CWMG-Walla Walla','CWMG-Advisor Extension'];
+const GS_ACCESS_DATA=[25,22,22,18,15,14,13,13,12,12,12,11,11,11,11,10,10,10,10,9,8,8,8,7,7,7,6,6,6,6,6,6,6,6,6,6,6,6,5,5,5,5,5,5,4,4,4,4,4,4,4,4,4,3,3,3,3,3,2,2,2,2,2,2,1];
+const GS_ACCESS_TOTAL=482;
 const GS_ACCESS_UPDATED='2026-12-28';
 // GS_ACCESS_DATA_END
 // GS_ACCESS_HH_DATA_START
@@ -1085,7 +1087,7 @@ const GS_CUSTODIAN_AUM_UPDATED='2026-12-28';
 // GS_CUSTODIAN_AUM_DATA_END
 // GS_PREV_CUSTODIAN_DATA_START
 const GS_PREV_CUSTODIAN_AUM=[20389636.88,17398428952.87,37371745296.47];
-const GS_PREV_CUSTODIAN_ACCTS=[98,114028,231920];
+const GS_PREV_CUSTODIAN_ACCTS=[99,114028,231920];
 const GS_PREV_CUSTODIAN_DATE='2026-12-25';
 // GS_PREV_CUSTODIAN_DATA_END
 new Chart(document.getElementById('accessChart'),{
