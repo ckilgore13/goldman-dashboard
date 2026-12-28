@@ -41,6 +41,9 @@
   .tl{font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--tm);margin-bottom:8px}
   .tv{font-size:32px;font-weight:700;line-height:1}
   .tsub{font-size:12px;color:var(--ts);margin-top:6px}
+  .tip-wrap{position:relative;cursor:help;text-decoration:underline dotted;text-underline-offset:3px}
+  .tip-wrap::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#1c1c2e;color:#e8e8f0;font-size:11px;line-height:1.6;padding:8px 12px;border-radius:7px;border:1px solid rgba(255,255,255,.12);white-space:pre;max-width:320px;width:max-content;pointer-events:none;opacity:0;transition:opacity .15s ease;z-index:200;box-shadow:0 4px 16px rgba(0,0,0,.35)}
+  .tip-wrap:hover::after{opacity:1}
 
   .card{background:var(--cb);border-radius:10px;padding:22px 22px 18px;box-shadow:var(--sh);border:1px solid var(--bd);margin-bottom:20px}
   .ct{font-size:14px;font-weight:600;margin-bottom:3px}
@@ -882,7 +885,7 @@ function applyOrionData(){
   const tileOffices=document.querySelector('.tile:nth-child(4) .tv');
   if(tileOffices)tileOffices.textContent=GS_AUM_BY_OFFICE_LABELS.length;
   const tileOfficesSub=document.querySelector('.tile:nth-child(4) .tsub');
-  if(tileOfficesSub){var labs=GS_AUM_BY_OFFICE_LABELS;if(!labs||labs.length===0){tileOfficesSub.textContent='No funded offices yet';}else if(labs.length<=3){tileOfficesSub.textContent=labs.join(', ');}else{tileOfficesSub.textContent=labs.slice(0,2).join(', ')+' + '+(labs.length-2)+' more';tileOfficesSub.title=labs.join(', ');tileOfficesSub.style.cursor='help';}}
+  if(tileOfficesSub){var labs=GS_AUM_BY_OFFICE_LABELS;if(!labs||labs.length===0){tileOfficesSub.textContent='No funded offices yet';}else if(labs.length<=3){tileOfficesSub.textContent=labs.join(', ');}else{tileOfficesSub.textContent=labs.slice(0,2).join(', ')+' + '+(labs.length-2)+' more';tileOfficesSub.classList.add('tip-wrap');tileOfficesSub.setAttribute('data-tip',labs.join('\n'));}}
   // L/S card
   const lsCard=Array.from(document.querySelectorAll('.card')).find(function(c){return c.querySelector('.ct')&&c.querySelector('.ct').textContent.includes('L/S');});
   if(lsCard){
