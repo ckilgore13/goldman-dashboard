@@ -882,7 +882,7 @@ function applyOrionData(){
   const tileOffices=document.querySelector('.tile:nth-child(4) .tv');
   if(tileOffices)tileOffices.textContent=GS_AUM_BY_OFFICE_LABELS.length;
   const tileOfficesSub=document.querySelector('.tile:nth-child(4) .tsub');
-  if(tileOfficesSub)tileOfficesSub.textContent=GS_AUM_BY_OFFICE_LABELS.join(', ')||'No funded offices yet';
+  if(tileOfficesSub){var labs=GS_AUM_BY_OFFICE_LABELS;if(!labs||labs.length===0){tileOfficesSub.textContent='No funded offices yet';}else if(labs.length<=3){tileOfficesSub.textContent=labs.join(', ');}else{tileOfficesSub.textContent=labs.slice(0,2).join(', ')+' + '+(labs.length-2)+' more';tileOfficesSub.title=labs.join(', ');tileOfficesSub.style.cursor='help';}}
   // L/S card
   const lsCard=Array.from(document.querySelectorAll('.card')).find(function(c){return c.querySelector('.ct')&&c.querySelector('.ct').textContent.includes('L/S');});
   if(lsCard){
@@ -1090,6 +1090,7 @@ const GS_PREV_CUSTODIAN_AUM=[20389636.88,17398428952.87,37371745296.47];
 const GS_PREV_CUSTODIAN_ACCTS=[99,114028,231920];
 const GS_PREV_CUSTODIAN_DATE='2026-12-25';
 // GS_PREV_CUSTODIAN_DATA_END
+(function(){var n=GS_ACCESS_LABELS.length;var h=Math.max(490,n*22+60);document.getElementById('accessChart').parentElement.style.height=h+'px';})();
 new Chart(document.getElementById('accessChart'),{
   type:'bar',
   data:{
